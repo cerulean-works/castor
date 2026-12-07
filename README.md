@@ -1,6 +1,4 @@
-![Cerulean Labs Castor banner](assets/banner.png)
-
----
+<p align="center"><img src=".github/assets/banner.png" alt="Castor" width="100%"></p>
 
 # Identically Trained Language Models Break on Different Jailbreaks
 
